@@ -3,7 +3,7 @@ name = "templatex"
 version = "0.1.0"
 description = "Default template for PDM package"
 authors = [
-    {name = "oedokumaci", email = "oral.ersoy.dokumaci@gmail.com"},
+    {name = "oedokumaci"},
 ]
 dependencies = [
     "pre-commit>=3.6.0",

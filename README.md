@@ -20,4 +20,5 @@ This is a LaTeX project template to kick start your research paper or document p
 4. Git clone the repository to your local machine.
 5. Cd into the repository directory.
 6. There is a Makefile in the project directory, run `make setup` to setup the project. You can run `make help` to see the available commands as below. The Makefile is also used in the CI/CD pipeline.
-7. Remember to edit this README file to reflect your project details.
+7. Install a TeX distribution with `latexmk` and `pdflatex`, then run `make run` to build `src/main.pdf`.
+8. Remember to edit this README file to reflect your project details.

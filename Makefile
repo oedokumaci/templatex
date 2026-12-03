@@ -37,8 +37,8 @@ else
 	@echo '}' >> .vscode/settings.json
 endif
 
-run:  ## Run project
-	pdm run python -m templatex
+run:  ## Build src/main.pdf
+	latexmk -cd -pdf -interaction=nonstopmode -halt-on-error src/main.tex
 
 pre-commit: clean  ## Run pre-commit
 	pdm run pre-commit run --all-files
